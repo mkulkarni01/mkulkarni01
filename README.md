@@ -1,16 +1,21 @@
-## Hi there 👋
+### Mihir Kulkarni
 
-<!--
-**mkulkarni01/mkulkarni01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I’m currently a student at the University of Glasgow, getting a Master's of Science in Urban Analytics.
 
-Here are some ideas to get you started:
+📌 Previously I...
+- Completed my Bachelor of Arts in Economics with a specialization in Data Analytics at University of California, Davis.
+- Worked as a Business Systems Analyst at OCTA in Orange County, California
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I’m currently learning ...
+
+📫 How to reach me: [Email me](mailto:mihirk@cox.net)
+
+---
+
+### 💡 Skills
+- SQL, Databases, Oracle EPM, Python, R, VBA
+- Qlik Sense, Power BI, PowerApps, MS Access, ArcGIS
+- Data Reporting, Data Visualization, Predictive Modeling
+- Data Integration, Automation, Business Intelligence Tools
+- System Development, User Administration, Process Automation
+- Project Management, Testing & Training, System Maintenance
